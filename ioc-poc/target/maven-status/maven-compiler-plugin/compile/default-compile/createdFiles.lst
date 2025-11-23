@@ -1,0 +1,10 @@
+com\example\ioc_poc\IocPocApplication.class
+com\example\ioc_poc\dao\DaoImpl2.class
+com\example\ioc_poc\config\PropertyDrivenConfig.class
+com\example\ioc_poc\dao\DaoFile.class
+com\example\ioc_poc\metier\MetierImpl.class
+com\example\ioc_poc\presentation\Presentation2.class
+com\example\ioc_poc\dao\DaoImpl.class
+com\example\ioc_poc\metier\IMetier.class
+com\example\ioc_poc\dao\IDao.class
+com\example\ioc_poc\dao\DaoApi.class
